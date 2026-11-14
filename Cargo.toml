@@ -1,0 +1,9 @@
+[workspace]
+resolver = "2"
+members = ["crates/glm-core", "crates/glm-py"]
+
+[profile.release]
+opt-level = 3
+lto = "fat"
+codegen-units = 1
+debug = 1

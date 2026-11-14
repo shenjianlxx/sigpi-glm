@@ -1,0 +1,15 @@
+[build-system]
+requires = ["maturin>=1.7,<2"]
+build-backend = "maturin"
+
+[project]
+name = "sigpi-glm"
+version = "0.1.0"
+requires-python = ">=3.10"
+dependencies = ["numpy"]
+
+[tool.maturin]
+manifest-path = "crates/glm-py/Cargo.toml"
+python-source = "python"
+module-name = "sigpi_glm._core"
+features = ["pyo3/extension-module"]
